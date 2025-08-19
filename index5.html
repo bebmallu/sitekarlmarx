@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Fontes e Crédito</title>
+	<link rel="stylesheet" type="text/css" href="style5.css">
+	<a href="index2.html"></a>
+	<a href="index.html"></a>
+	<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header>  
+    <a href="index.html" class="icone-home">
+      <div class="container-icones">
+        <img src="casa.png" alt="Voltar para início" />
+      </a>
+      <a href="index2.html" class="icone-voltar">
+        <img src="home.png" alt="Voltar à página anterior" />
+      </a>
+    </div>
+    <div class="container">
+     <img src="karl.png" alt="name" width="443" height="180">
+   </div>
+ </header>
+ <section>
+  <button class="abrir-menu" onclick="abrirMenu()">☰ Menu</button>
+
+  <div id="menuLateral" class="menu">
+    <a href="javascript:void(0)" class="fechar" onclick="fecharMenu()">×</a>
+    <a href="index.html" target="_blank">Início</a>
+    <a href="#pkm">*Por que estudar Karl Marx?</a> 
+    <a href="index2.html" target="_blank">Teoria</a>
+    <a href="index3.html" target="_blank">- Ideias e Conceitos</a>
+    <a href="index4.html" target="_blank">- Impactos na sociedade contemporânea</a>
+    <a href="#pkml">*Legado e Influência</a>   
+    <a href="index6.html" target="_blank">Bibilioteca Digital</a>  
+  </div>
+
+  <script>
+    function abrirMenu() {
+      document.getElementById("menuLateral").style.width = "250px";
+    }
+    function fecharMenu() {
+      document.getElementById("menuLateral").style.width = "0";
+    }
+  </script>
+</section>
+</header>
+<section >
+  <div class="centro">
+    <h1 class="font">Informações</h1>
+    <p>Este site foi desenvolvido como resultado de um trabalho interdisciplinar realizado em grupo, integrando os campos da Filosofia e do Web Design. A proposta teve como objetivo promover uma reflexão crítica sobre temas filosóficos contemporâneos, ao mesmo tempo em que explorava os fundamentos da criação digital e da experiência do usuário.
+      Para a construção da plataforma, foram utilizadas as linguagens de programação HTML, CSS e JavaScript, permitindo a estruturação do conteúdo, a estilização visual e a implementação de funcionalidades interativas. O projeto representa não apenas uma aplicação técnica, mas também um exercício de colaboração, criatividade e pensamento reflexivo, evidenciando a importância da integração entre áreas do conhecimento.
+      A pesquisa e o desenvolvimento do conteúdo foram conduzidos de forma colaborativa pelos integrantes do grupo: Eloá Lopes, Maria Luiza, Allan Matheus e Alicia Bortolini. Cada membro contribuiu com perspectivas únicas e complementares, enriquecendo o processo criativo e garantindo a qualidade conceitual e técnica do projeto.
+    </p>
+  </div>
+</section>
+<section>
+  <hr>
+  <p>Algumas imagens foram geradas por IA.<br>
+    Todas criadas pelo <a href="https://copilot.microsoft.com/"> Copilot.</a></p>
+  </hr>
+</section>
+<section class="fps">
+  <h1 class="font">Fontes de pesquisa </h1>
+  <ul>
+   <li><a href="https://brasilescola.uol.com.br/sociologia/karl-marx.html">Brasil Escola</a></li>
+   <li><a href="-https://www2.uesb.br/laboratorios/lemarx/">LEmarx UESB</a></li>
+   <li><a href="-https://www.ige.unicamp.br/lehg/a-atualidade-do-pensamento-de-karl-marx/#:~:text=A%20atualidade%20de%20Marx%20nos,enquanto%20necessidade%20premente%20civilizacional%20humana.">LEHG</a></li>
+   <li><a href="-https://marxismo.org.br/sobre-as-tres-fontes-e-as-tres-partes-constitutivas-do-marxismo/">OCI-ICR</a></li>
+   <li><a href="https://www.todamateria.com.br/karl-marx/ ">TodaMateria</a></li>
+ </ul>
+</section>
+<footer>
+  <div class="container">
+    <hr>
+    <p>© All rights reserved to the group.2025
+      <br>Instituto Federal Catarinense - Campus Fraiburgo
+      <br>Maria Luiza,Alicia Bortolini,Allan Matheus,Eloá Lopes
+    Trabalho Interdisciplinar_Web Design/Filosofia</p>
+    
+  </div>
+</footer>
+</body>
+</html>

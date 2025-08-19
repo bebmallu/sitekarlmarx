@@ -1,0 +1,169 @@
+body {
+	font-family:lora;
+	background-color:#F7E7CE;
+	margin: 0;
+	padding: 0;
+}
+
+header {
+	background-color:#ad1818;
+
+}
+.icone-home img {
+  width: 50px;
+  height: 50px;
+  float: right;
+  padding-top: 130px;
+  margin-right: 10px;
+}
+
+
+h1{
+ font-size: 70px;
+}
+
+.font {
+ font-family: "Bungee", sans-serif;
+ font-size: 70px;
+ font-style: normal;
+ color: #ad1818;
+}
+
+
+.abrir-menu {
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  font-size: 20px;
+  background-color: #f7e7ce;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.menu {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: #f7e7ce;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+  border-left: 4px solid #ad1818; /* Borda vermelha adicionada */
+
+}
+
+.menu a {
+  padding: 10px 30px;
+  text-decoration: none;
+  font-size: 22px;
+  color: #5f4022;
+  display: block;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background-color: #ead6b3;
+}
+
+.fechar {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 36px;
+}
+
+footer {
+ text-align: center;
+ font-size: 20px;
+ color: gray;
+}
+
+hr{
+  border: 1px solid;
+  color: #ad1818; 
+  width: 100%; 
+  margin: 20px auto;
+}
+
+div.caixap {
+  margin-top:40px;
+  width: 50%;
+}
+
+div.caixa1, div.caixa2 {
+  width: 800px;
+  height: 200px;
+  background-color: #ad1818;
+  color: white;
+  font-size: 25px;
+  border-radius: 50px;
+  transition: 0.5s ease;
+  margin: 40px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.caixa1:hover, .caixa2:hover {
+  background-color: #7f1212;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.sessao-link{
+  text-decoration: none;
+}
+
+section.principal {
+  display: flex;
+  gap: 30px;
+}
+
+section.ladoE {  
+  width: 50%;
+  padding: 20px;
+  font-size: 30px;
+  color: black; 
+  margin-bottom: 10px;
+  font-family: lora;
+  margin-left: 20px; 
+}
+
+section.ladoD { 
+  padding: 20px;
+  align-items: center;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.ladoD img {
+  width: 724px;               
+  height:auto;
+  border: 8px solid #ad1818;   
+  padding: 4px;                
+  box-sizing: border-box;      
+}
+
+.imagem-com-legenda {
+  text-align: center;
+  margin: 20px;
+}
+
+.imagem-com-legenda img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.legenda {
+  font-size: 18px;
+  color: #555;
+  margin-top: 8px;
+  font-style: italic;
+}
